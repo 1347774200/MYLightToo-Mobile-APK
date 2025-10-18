@@ -1,0 +1,39 @@
+# 示例灯具属性关键字
+# 用于离线测试和扩展 QuickPresetCreator 的关键词匹配。
+# 将以下内容导入文字编辑器，结合实际灯库中出现的通道名称进行对照。
+
+FixtureType: LED Par RGB
+Attributes:
+  - Dimmer
+  - Red
+  - Green
+  - Blue
+  - Strobe
+
+FixtureType: Moving Head Spot
+Attributes:
+  - Dimmer
+  - Gobo Wheel 1
+  - Gobo Wheel 2
+  - Color Wheel
+  - Prism
+  - Frost
+  - Focus
+  - Zoom
+  - Shutter
+  - Pan
+  - Tilt
+
+FixtureType: Beam Light
+Attributes:
+  - Dimmer
+  - Beam Shaper
+  - Beam Rotation
+  - Focus
+  - Gobo Static
+  - Gobo Rotation
+  - Color Mix
+  - Shutter Strobe
+
+# 根据实际灯具，可将出现的属性名称添加到 config.lua 的关键词列表里，
+# 以增强插件自动识别能力。

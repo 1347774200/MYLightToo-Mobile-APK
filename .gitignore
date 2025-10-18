@@ -1,0 +1,28 @@
+# Python cache and build artefacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+
+# Buildozer / Kivy build output
+build/
+bin/
+*.apk
+*.aab
+*.spec~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local tooling
+.idea/
+.vscode/
