@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+bin/
+*.egg-info/
+
+# Buildozer / Android artifacts
+.buildozer/
+*.apk
+*.aab
+*.keystore
+*.log
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# IDE directories
+.vscode/
+.idea/
+*.iml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Flutter sample outputs
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.melos_tooling/
+
+# Node modules
+node_modules/
